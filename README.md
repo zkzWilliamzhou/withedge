@@ -1,5 +1,7 @@
 # withedge
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **Terminal command boundary control tool. Visualize and audit command execution boundaries.**
 
 ## 描述
@@ -16,7 +18,7 @@ withedge 通过可视化和审计终端命令的边界控制，帮助开发者�
 ## 安装
 
 ```bash
-npm install withedge -g
+npm installNone github:zkzWilliamzhou/withedge -g
 # 或克隆仓库
 git clone https://github.com/yourname/withedge.git
 cd withedge
