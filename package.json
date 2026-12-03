@@ -1,5 +1,5 @@
 {
-  "name": "withedge",
+  "name": "@zkzwilliamzhou/withedge",
   "version": "0.1.0",
   "description": "Terminal command boundary control tool. Visualize and audit command execution boundaries.",
   "main": "dist/index.js",
@@ -13,7 +13,14 @@
     "visualize": "node dist/cli.js visualize",
     "audit": "node dist/cli.js audit"
   },
-  "keywords": ["terminal", "command", "security", "audit", "cli", "nodejs"],
+  "keywords": [
+    "terminal",
+    "command",
+    "security",
+    "audit",
+    "cli",
+    "nodejs"
+  ],
   "author": "WorkBuddy",
   "license": "MIT",
   "devDependencies": {
